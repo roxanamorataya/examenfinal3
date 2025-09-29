@@ -1,0 +1,81 @@
+
+
+.contenedor {
+    width: auto;
+    height: auto;
+
+    display: grid;
+    grid-template-columns:1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr 1fr;
+
+    border: 1px solid black;
+}
+
+.cuadro {
+    width: auto;
+    height: 200px;
+    border: 1px solid black;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-weight: bolder;
+    font-family: sans-serif;
+
+
+    border-radius: 20px;
+    margin: 10px;
+    
+}
+
+.uno {
+    background-color: rgb(29, 170, 226);
+    grid-column: 1/3;
+}
+
+.dos {
+    
+    background-color: aqua;
+    
+}
+
+.tres {
+    background-color: rgb(22, 60, 131);
+    height: auto;
+    grid-column: 4/4;
+    grid-row: 1/3;
+}
+
+.cuatro {
+    background-color: rgb(12, 71, 148);
+}
+
+.cinco {
+    height: auto;
+    background-color: rgb(65, 136, 230);
+    grid-column: 1/3;
+    grid-row: 3/5;
+}
+.seis{
+    background-color: rgb(22, 60, 131);
+}
+.siete {
+    background-color: rgb(42, 155, 221);
+}
+.ocho {
+    background-color: rgb(38, 124, 236);
+}
+.nueve {
+    background-color: rgb(35, 171, 189);
+}
+
+.diez {
+    border: none;
+    box-shadow: none;
+    background-color: rgb(22, 82, 131);
+}
+
+.once {
+    background-color: rgb(24, 124, 218);
+}
